@@ -52,7 +52,9 @@ BFF这个词乍一听起来很抽象，实际上离我们并不遥远，技术�
 ### 参考阅读
 
 [Pattern: Backends For Frontends](https://samnewman.io/patterns/architectural/bff/)
+
 [bff-soundcloud](https://www.thoughtworks.com/insights/blog/bff-soundcloud)
+
 [微服务架构：BFF和网关是如何演化出来的？](https://mp.weixin.qq.com/s/EToZ5wqfQCevmgRwdEWdcg)
 
 downstream services 下游服务
