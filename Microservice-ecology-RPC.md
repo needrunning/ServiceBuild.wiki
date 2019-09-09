@@ -74,10 +74,19 @@ RPC服务调用方式 分为
 
 这篇文章从RPC定义开始，以RPC结构，原理和调用方式简单介绍了RPC，RPC在分布式系统构建过程中发挥至关重要的作用，后续我会结合工程实践进一步的深入思考关于RPC，分布式相关的问题。敬请关注
 
+end 2019年9月
+
+### 参考
+
 Dubbo社区文集地址
 
 [https://github.com/apache/dubbo-website/tree/master/blog/zh-cn](https://github.com/apache/dubbo-website/tree/master/blog/zh-cn)
 
+-----------------------------------
+
+文章已同步到公众号《图南科技》欢迎关注
+
+![图南科技.png](https://upload-images.jianshu.io/upload_images/5651-f9a95406471f320b.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 
 
